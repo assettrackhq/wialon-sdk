@@ -311,8 +311,13 @@ src/
 
 Issues and pull requests are welcome. Keep the SDK transport-focused: typed methods, no UI or state-management dependencies, and it has to work both against a Wialon host directly and through a proxy. A new method needs JSDoc, a test, and an entry in `docs/parameters.md`.
 
+## Need the integration built?
+
+The SDK is the transport layer. If you would rather not build the sync, retries and mapping on top of it yourself, Asset Track builds Wialon integrations to ERP, TMS, CMMS and BI: a fixed quote after a free 30-minute call, with the source code and a runbook at handover. See [Wialon integration](https://theassettrack.com/wialon-integration/).
+
 ## Related
 
+- [Wialon MCP server](https://github.com/assettrackhq/wialon-mcp): ask your Wialon fleet questions from Claude, ChatGPT, Cursor or Codex
 - [Wialon API guide](https://theassettrack.com/wialon-api/): independent notes on the Remote API, with every claim sourced
 - [Asset Track](https://theassettrack.com/): data infrastructure for Wialon partners
 
