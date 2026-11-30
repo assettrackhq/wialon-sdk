@@ -1,5 +1,5 @@
 {
-  "name": "@assettrack/wialon-sdk",
+  "name": "wialon-sdk",
   "version": "0.1.0",
   "description": "Typed TypeScript client for the Wialon Remote API: token login, units, trips, drivers, geofences, reports and messages. Works in Node.js, edge runtimes and the browser.",
   "homepage": "https://theassettrack.com/wialon-api/sdk/",

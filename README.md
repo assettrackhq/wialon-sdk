@@ -4,7 +4,7 @@
 
 **Typed client for the Wialon Remote API — token login, units, trips, drivers, geofences, reports and messages, for Node.js and the browser.**
 
-[![npm](https://img.shields.io/npm/v/@assettrack/wialon-sdk?color=cb3837&logo=npm)](https://www.npmjs.com/package/@assettrack/wialon-sdk)
+[![npm](https://img.shields.io/npm/v/wialon-sdk?color=cb3837&logo=npm)](https://www.npmjs.com/package/wialon-sdk)
 [![CI](https://github.com/assettrackhq/wialon-sdk/actions/workflows/ci.yml/badge.svg)](https://github.com/assettrackhq/wialon-sdk/actions/workflows/ci.yml)
 [![TypeScript](https://img.shields.io/badge/TypeScript-strict-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![Node](https://img.shields.io/badge/Node-18%2B-339933?logo=node.js&logoColor=white)](https://nodejs.org/)
@@ -19,7 +19,7 @@
 </div>
 
 ```ts
-import { WialonSdk } from "@assettrack/wialon-sdk";
+import { WialonSdk } from "wialon-sdk";
 
 const sdk = new WialonSdk();
 await sdk.auth.loginWithToken({ token: process.env.WIALON_TOKEN! });
@@ -98,17 +98,17 @@ Gurtam ships JavaScript and other SDKs on sdk.wialon.com, built around the brows
 ## Install
 
 ```bash
-npm install @assettrack/wialon-sdk
+npm install wialon-sdk
 ```
 
 ```bash
-pnpm add @assettrack/wialon-sdk   # or: yarn add / bun add
+pnpm add wialon-sdk   # or: yarn add / bun add
 ```
 
 ## Quick start
 
 ```ts
-import { WialonSdk } from "@assettrack/wialon-sdk";
+import { WialonSdk } from "wialon-sdk";
 
 const sdk = new WialonSdk({ host: "https://hst-api.wialon.com" });
 
@@ -179,7 +179,7 @@ Identical reads already in flight share one response: `core/search_item(s)`, `ev
 ## Error handling
 
 ```ts
-import { WialonSdkError } from "@assettrack/wialon-sdk";
+import { WialonSdkError } from "wialon-sdk";
 
 try {
   await sdk.units.list({ flags: 0x1 });
