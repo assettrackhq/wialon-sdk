@@ -1,0 +1,67 @@
+{
+  "name": "@assettrack/wialon-sdk",
+  "version": "0.1.0",
+  "description": "Typed TypeScript client for the Wialon Remote API: token login, units, trips, drivers, geofences, reports and messages. Works in Node.js, edge runtimes and the browser.",
+  "homepage": "https://theassettrack.com/wialon-api/sdk/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/assettrackhq/wialon-sdk.git"
+  },
+  "bugs": {
+    "url": "https://github.com/assettrackhq/wialon-sdk/issues"
+  },
+  "author": "Asset Track (https://theassettrack.com)",
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "tsup",
+    "check-types": "tsc --noEmit",
+    "docs": "typedoc",
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix",
+    "test": "vitest run"
+  },
+  "keywords": [
+    "wialon",
+    "wialon-api",
+    "wialon-sdk",
+    "wialon-remote-api",
+    "gurtam",
+    "fleet",
+    "fleet-management",
+    "gps",
+    "gps-tracking",
+    "telematics",
+    "vehicle-tracking",
+    "typescript",
+    "nodejs"
+  ],
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@types/node": "^24.0.0",
+    "eslint": "^10.10.0",
+    "globals": "^17.12.0",
+    "tsup": "^8.3.5",
+    "typedoc": "^0.28.5",
+    "typescript": "^5.8.3",
+    "typescript-eslint": "^8.70.0",
+    "vitest": "^3.2.4"
+  }
+}

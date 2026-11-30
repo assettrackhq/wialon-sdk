@@ -1,0 +1,9 @@
+{
+  "entryPoints": ["src/index.ts"],
+  "out": "docs/api",
+  "excludePrivate": true,
+  "excludeProtected": false,
+  "sort": ["source-order"],
+  "readme": "README.md",
+  "tsconfig": "tsconfig.json"
+}
